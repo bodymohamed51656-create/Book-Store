@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.nav{
+    background-image: url(/public/533643aa8db82414f48d43a992d009dda3961386.png);
+    object-fit: cover;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 804px;
+
+}
